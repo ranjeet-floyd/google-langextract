@@ -1,0 +1,9 @@
+# Sample News Article
+
+WASHINGTON - The Federal Reserve announced Wednesday that it will raise interest rates by 0.25 percentage points, marking the fourth consecutive increase this year. Fed Chairman Jerome Powell stated during a press conference that the decision was unanimous among board members.
+
+The central bank cited ongoing concerns about inflation, which reached 6.2% last month according to the Bureau of Labor Statistics. Powell emphasized that the Fed remains committed to bringing inflation back to its 2% target.
+
+Wall Street reacted positively to the news, with the Dow Jones Industrial Average rising 1.3% in after-hours trading. Technology stocks, particularly those of major companies like Microsoft and Google, showed strong gains.
+
+Economic analysts at Goldman Sachs predict that these rate hikes will help cool the overheated housing market, which has seen median home prices increase by 15% over the past year in major metropolitan areas including New York, Los Angeles, and Chicago.

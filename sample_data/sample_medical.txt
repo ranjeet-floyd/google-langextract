@@ -1,0 +1,15 @@
+# Sample Medical Text (For Demonstration Only)
+
+Patient presents with chest pain and shortness of breath. ECG shows ST elevation. Administered aspirin 325mg chewable immediately. Started IV line and gave nitroglycerin 0.4mg sublingual every 5 minutes for pain relief.
+
+Patient has history of diabetes mellitus type 2, currently taking metformin 500mg twice daily with meals. Blood pressure elevated at 160/95 mmHg.
+
+Recommended cardiac catheterization to evaluate for coronary artery disease. Started heparin 5000 units IV bolus followed by continuous infusion at 1000 units/hour.
+
+Discharge medications:
+1. Clopidogrel 75mg once daily
+2. Metoprolol 25mg twice daily  
+3. Atorvastatin 40mg at bedtime
+4. Continue metformin as previously prescribed
+
+*** DISCLAIMER: This is fictional text for demonstration purposes only. Not for medical use. ***
